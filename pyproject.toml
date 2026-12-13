@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lektor-security-txt"
+version = "1.0.0"
+description = "Generates /.well-known/security.txt (RFC 9116) for your Lektor site."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "Justas" }]
+keywords = ["Lektor plugin", "security.txt", "RFC 9116"]
+classifiers = [
+    "Framework :: Lektor",
+    "Environment :: Plugins",
+    "Environment :: Web Environment",
+]
+dependencies = ["Lektor"]
+
+[project.urls]
+Homepage = "https://kokybiskasvetaine.lt/en/"
+Source = "https://github.com/ello-lithuania/lektor-security-txt"
+
+[project.entry-points."lektor.plugins"]
+security-txt = "lektor_security_txt:SecurityTxtPlugin"
+
+[tool.setuptools]
+py-modules = ["lektor_security_txt"]
